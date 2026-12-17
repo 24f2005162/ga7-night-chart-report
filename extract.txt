@@ -1,0 +1,12 @@
+
+Extraction instructions:
+
+1. Open the GA7 chart using the assignment page.
+2. Select the first week and inspect dates D01 to D06.
+3. Record the exact whole-dollar revenue displayed for each date.
+4. Select the second week and inspect dates D07 to D12.
+5. Record the exact revenue for each date.
+6. Store the date codes and values in report.json.
+7. Validate that all 12 values are whole-dollar integers and that the assignment ID matches the chart.
+
+The report values in this repository were recorded manually from the chart.
